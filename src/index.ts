@@ -6,6 +6,10 @@ const app = new Hono()
 
 app.use('*', cors()) // allow CORS for testing
 
+app.get('/', (c) => {
+  return c.text('Ratex is running! Visit https://github.com/ravvdevv/ratext')
+})
+
 // Define POST endpoint
 app.post('/text', async (c) => {
   try {
